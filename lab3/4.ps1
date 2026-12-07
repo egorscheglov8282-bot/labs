@@ -1,0 +1,1 @@
+﻿Get-Process | Where-Object {$_.Name -match "[sStT]$"} | Sort-Object Name | ConvertTo-Html Name, Id, BasePriority | Out-File "proc.html" -Encoding UTF8

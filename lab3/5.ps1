@@ -1,0 +1,1 @@
+﻿(Get-ChildItem C:\Windows -Include *.bmp,*.jpg -File -Recurse -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum)

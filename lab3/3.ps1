@@ -1,0 +1,1 @@
+﻿Get-Process | Where-Object {$_.Id -gt 100} | Sort-Object TotalProcessorTime | Format-Table Name, Id, PriorityClass, UserProcessorTime, TotalProcessorTime | Out-File processes_3.txt

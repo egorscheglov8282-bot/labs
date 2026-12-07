@@ -1,0 +1,1 @@
+﻿Get-ChildItem C:\Windows -Directory | Where-Object {$_.Name -match '[ST]$'} | Sort-Object Name | Format-Table Name, CreationTime, Mode | Out-File zadanie8.txt
